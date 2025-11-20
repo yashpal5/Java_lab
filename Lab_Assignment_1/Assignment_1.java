@@ -1,3 +1,10 @@
+package Lab_Assignment_1;
+/*Creae a Student Record Management system that allows the user to input, display, and
+calculate grades for students. Implement a class-based structure using Object- Oriented
+Programming principles to manage student data such as roll number, name, course, marks,
+and grade. The program should also allow the display of student records and calculate the
+grade based on marks*/
+
 import java.util.Scanner;
 
 class Student {
@@ -74,7 +81,7 @@ class StudentManagementSystem {
     }
 }
 
-public class Main {
+public class Assignment_1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         StudentManagementSystem sms = new StudentManagementSystem();
